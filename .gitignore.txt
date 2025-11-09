@@ -1,0 +1,24 @@
+# Ignorar entornos virtuales
+.venv/
+venv/
+env/
+
+# Archivos temporales y compilados
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.dll
+*.so
+*.dylib
+
+# Modelos y datos grandes
+*.pt
+*.pth
+*.h5
+*.onnx
+*.mp4
+*.avi
+
+# Configuraciones de entorno local
+*.env

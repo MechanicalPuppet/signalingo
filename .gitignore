@@ -1,0 +1,72 @@
+# ==== ENTORNOS VIRTUALES ====
+.venv/
+venv/
+env/
+ENV/
+build/
+develop-eggs/
+dist/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==== ARCHIVOS PYTHON ====
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==== CONFIGURACIÓN Y LOGS ====
+*.log
+*.pot
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+*.env
+.env
+.DS_Store
+
+# ==== DATOS Y MODELOS ====
+*.pt
+*.pth
+*.h5
+*.onnx
+*.ckpt
+*.weights
+*.tflite
+*.joblib
+*.pkl
+
+# ==== VIDEOS Y MULTIMEDIA ====
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.gif
+*.jpg
+*.jpeg
+*.png
+*.bmp
+
+# ==== NOTEBOOKS DE ENTRENAMIENTO ====
+.ipynb_checkpoints/
+
+# ==== SISTEMA / IDE ====
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==== TEMPORALES ====
+tmp/
+temp/
+*.bak
+*.old
