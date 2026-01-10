@@ -1,0 +1,31 @@
+# Entornos virtuales
+.venv/
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Datos pesados (no versionar por defecto)
+data/raw_videos/
+data/landmarks_npz/
+
+# Modelos y artefactos grandes (decide si LFS o ignorar)
+models/*.pt
+models/*.onnx
+
+# Archivos temporales / logs
+*.log
+logs/
+tmp/
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
